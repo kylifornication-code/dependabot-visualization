@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:56:12.481Z",
+  "totalAlerts": 412,
+  "bySeverity": {
+    "critical": 28,
+    "high": 158,
+    "medium": 169,
+    "low": 57,
+    "unknown": 0
+  },
+  "totalOpenPRs": 46,
+  "reposAffected": 8
+}
