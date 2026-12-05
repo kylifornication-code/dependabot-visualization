@@ -3526,5 +3526,19 @@
     },
     "totalOpenPRs": 46,
     "reposAffected": 8
+  },
+  {
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-05T15:28:57.396Z",
+    "totalAlerts": 412,
+    "bySeverity": {
+      "critical": 28,
+      "high": 158,
+      "medium": 169,
+      "low": 57,
+      "unknown": 0
+    },
+    "totalOpenPRs": 46,
+    "reposAffected": 8
   }
 ]
