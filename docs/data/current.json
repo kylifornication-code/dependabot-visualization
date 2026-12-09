@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T18:03:44.687Z",
+  "generatedAt": "2026-12-09T20:33:51.815Z",
   "summary": {
-    "totalAlerts": 418,
+    "totalAlerts": 426,
     "bySeverity": {
-      "critical": 28,
-      "high": 161,
+      "critical": 29,
+      "high": 168,
       "medium": 172,
       "low": 57,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 316,
+      "npm": 324,
       "pip": 102
     },
-    "totalOpenPRs": 47,
+    "totalOpenPRs": 48,
     "reposAffected": 8,
     "reposWithPRs": 9,
     "reposScanned": 9
@@ -51,9 +51,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/7",
-          "compatibilityDisplay": "57%",
-          "compatibilityMin": 57,
-          "compatibilityMax": 57
+          "compatibilityDisplay": "58%",
+          "compatibilityMin": 58,
+          "compatibilityMax": 58
         },
         {
           "number": 8,
@@ -71,9 +71,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/8",
-          "compatibilityDisplay": "69%",
-          "compatibilityMin": 69,
-          "compatibilityMax": 69
+          "compatibilityDisplay": "70%",
+          "compatibilityMin": 70,
+          "compatibilityMax": 70
         },
         {
           "number": 9,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "55%",
-          "compatibilityMin": 55,
-          "compatibilityMax": 55
+          "compatibilityDisplay": "53%",
+          "compatibilityMin": 53,
+          "compatibilityMax": 53
         },
         {
           "number": 34,
@@ -210,9 +210,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/34",
-          "compatibilityDisplay": "69%",
-          "compatibilityMin": 69,
-          "compatibilityMax": 69
+          "compatibilityDisplay": "65%",
+          "compatibilityMin": 65,
+          "compatibilityMax": 65
         }
       ],
       "ecosystems": [
@@ -312,9 +312,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "55%",
-          "compatibilityMin": 55,
-          "compatibilityMax": 55
+          "compatibilityDisplay": "53%",
+          "compatibilityMin": 53,
+          "compatibilityMax": 53
         }
       ],
       "ecosystems": [
@@ -363,6 +363,308 @@
         "npm"
       ],
       "oldestAlert": "2026-04-21T22:25:08Z"
+    },
+    {
+      "repo": "kylifornication-code/thedrizzle",
+      "name": "thedrizzle",
+      "owner": "kylifornication-code",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "alertCounts": {
+        "critical": 3,
+        "high": 17,
+        "medium": 16,
+        "low": 7,
+        "unknown": 0
+      },
+      "totalAlerts": 43,
+      "openPRs": 14,
+      "prs": [
+        {
+          "number": 38,
+          "title": "Bump @ai-sdk/provider-utils, @ai-sdk/react and ai",
+          "createdAt": "2026-09-08T18:09:38Z",
+          "updatedAt": "2026-10-30T01:36:53Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/38",
+          "compatibilityDisplay": null,
+          "compatibilityMin": null,
+          "compatibilityMax": null
+        },
+        {
+          "number": 46,
+          "title": "Bump @babel/core from 7.28.6 to 7.29.7",
+          "createdAt": "2026-09-15T15:12:03Z",
+          "updatedAt": "2026-10-30T01:36:53Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
+        },
+        {
+          "number": 55,
+          "title": "Bump follow-redirects from 1.16.0 to 1.16.1",
+          "createdAt": "2026-10-21T18:53:00Z",
+          "updatedAt": "2026-11-01T03:18:50Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/55",
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
+        },
+        {
+          "number": 56,
+          "title": "Bump launch-editor from 2.14.1 to 2.14.2",
+          "createdAt": "2026-10-26T12:10:09Z",
+          "updatedAt": "2026-11-01T03:08:41Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/56",
+          "compatibilityDisplay": "90%",
+          "compatibilityMin": 90,
+          "compatibilityMax": 90
+        },
+        {
+          "number": 57,
+          "title": "Bump postcss-selector-parser",
+          "createdAt": "2026-10-30T01:36:52Z",
+          "updatedAt": "2026-11-01T00:24:06Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/57",
+          "compatibilityDisplay": null,
+          "compatibilityMin": null,
+          "compatibilityMax": null
+        },
+        {
+          "number": 60,
+          "title": "Bump fast-uri from 3.1.8 to 3.1.9",
+          "createdAt": "2026-10-30T01:37:04Z",
+          "updatedAt": "2026-11-01T03:08:24Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/60",
+          "compatibilityDisplay": "80%",
+          "compatibilityMin": 80,
+          "compatibilityMax": 80
+        },
+        {
+          "number": 58,
+          "title": "Bump body-parser from 1.20.6 to 1.20.9",
+          "createdAt": "2026-10-30T01:37:04Z",
+          "updatedAt": "2026-10-31T22:21:35Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/58",
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
+        },
+        {
+          "number": 61,
+          "title": "Bump zod from 4.3.5 to 4.6.7",
+          "createdAt": "2026-10-30T01:40:09Z",
+          "updatedAt": "2026-10-31T22:17:34Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/61",
+          "compatibilityDisplay": "88%",
+          "compatibilityMin": 88,
+          "compatibilityMax": 88
+        },
+        {
+          "number": 62,
+          "title": "Bump qs from 6.14.2 to 6.14.3",
+          "createdAt": "2026-10-30T01:41:31Z",
+          "updatedAt": "2026-11-01T00:23:53Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/62",
+          "compatibilityDisplay": null,
+          "compatibilityMin": null,
+          "compatibilityMax": null
+        },
+        {
+          "number": 63,
+          "title": "Bump joi from 17.13.7 to 17.13.9",
+          "createdAt": "2026-11-05T00:24:16Z",
+          "updatedAt": "2026-11-09T03:05:34Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/63",
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
+        },
+        {
+          "number": 64,
+          "title": "Bump http-proxy-middleware from 2.0.10 to 2.0.12",
+          "createdAt": "2026-12-02T09:21:43Z",
+          "updatedAt": "2026-12-02T09:21:46Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/64",
+          "compatibilityDisplay": "80%",
+          "compatibilityMin": 80,
+          "compatibilityMax": 80
+        },
+        {
+          "number": 65,
+          "title": "Bump terser from 5.46.0 to 5.51.4",
+          "createdAt": "2026-12-07T05:56:56Z",
+          "updatedAt": "2026-12-07T05:56:57Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/65",
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
+        },
+        {
+          "number": 66,
+          "title": "Bump ws from 8.19.0 to 8.23.1",
+          "createdAt": "2026-12-09T03:42:10Z",
+          "updatedAt": "2026-12-09T03:42:11Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/66",
+          "compatibilityDisplay": "87%",
+          "compatibilityMin": 87,
+          "compatibilityMax": 87
+        },
+        {
+          "number": 67,
+          "title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "createdAt": "2026-12-09T13:17:03Z",
+          "updatedAt": "2026-12-09T13:17:05Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/67",
+          "compatibilityDisplay": "92%",
+          "compatibilityMin": 92,
+          "compatibilityMax": 92
+        }
+      ],
+      "ecosystems": [
+        "npm"
+      ],
+      "oldestAlert": "2026-03-03T01:38:53Z"
     },
     {
       "repo": "Buffalo-Drinking-Game/buffalo-drinking-game",
@@ -487,288 +789,6 @@
       "oldestAlert": "2026-05-11T20:05:43Z"
     },
     {
-      "repo": "kylifornication-code/thedrizzle",
-      "name": "thedrizzle",
-      "owner": "kylifornication-code",
-      "isPrivate": false,
-      "language": "TypeScript",
-      "alertCounts": {
-        "critical": 2,
-        "high": 10,
-        "medium": 16,
-        "low": 7,
-        "unknown": 0
-      },
-      "totalAlerts": 35,
-      "openPRs": 13,
-      "prs": [
-        {
-          "number": 34,
-          "title": "Bump ws",
-          "createdAt": "2026-08-07T14:38:55Z",
-          "updatedAt": "2026-09-15T15:05:17Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/34",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 38,
-          "title": "Bump @ai-sdk/provider-utils, @ai-sdk/react and ai",
-          "createdAt": "2026-09-08T18:09:38Z",
-          "updatedAt": "2026-10-30T01:36:53Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/38",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 46,
-          "title": "Bump @babel/core from 7.28.6 to 7.29.7",
-          "createdAt": "2026-09-15T15:12:03Z",
-          "updatedAt": "2026-10-30T01:36:53Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
-        },
-        {
-          "number": 55,
-          "title": "Bump follow-redirects from 1.16.0 to 1.16.1",
-          "createdAt": "2026-10-21T18:53:00Z",
-          "updatedAt": "2026-11-01T03:18:50Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/55",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
-        },
-        {
-          "number": 56,
-          "title": "Bump launch-editor from 2.14.1 to 2.14.2",
-          "createdAt": "2026-10-26T12:10:09Z",
-          "updatedAt": "2026-11-01T03:08:41Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/56",
-          "compatibilityDisplay": "90%",
-          "compatibilityMin": 90,
-          "compatibilityMax": 90
-        },
-        {
-          "number": 57,
-          "title": "Bump postcss-selector-parser",
-          "createdAt": "2026-10-30T01:36:52Z",
-          "updatedAt": "2026-11-01T00:24:06Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/57",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 60,
-          "title": "Bump fast-uri from 3.1.8 to 3.1.9",
-          "createdAt": "2026-10-30T01:37:04Z",
-          "updatedAt": "2026-11-01T03:08:24Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/60",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
-        },
-        {
-          "number": 58,
-          "title": "Bump body-parser from 1.20.6 to 1.20.9",
-          "createdAt": "2026-10-30T01:37:04Z",
-          "updatedAt": "2026-10-31T22:21:35Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/58",
-          "compatibilityDisplay": "82%",
-          "compatibilityMin": 82,
-          "compatibilityMax": 82
-        },
-        {
-          "number": 61,
-          "title": "Bump zod from 4.3.5 to 4.6.7",
-          "createdAt": "2026-10-30T01:40:09Z",
-          "updatedAt": "2026-10-31T22:17:34Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/61",
-          "compatibilityDisplay": "86%",
-          "compatibilityMin": 86,
-          "compatibilityMax": 86
-        },
-        {
-          "number": 62,
-          "title": "Bump qs from 6.14.2 to 6.14.3",
-          "createdAt": "2026-10-30T01:41:31Z",
-          "updatedAt": "2026-11-01T00:23:53Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/62",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 63,
-          "title": "Bump joi from 17.13.7 to 17.13.9",
-          "createdAt": "2026-11-05T00:24:16Z",
-          "updatedAt": "2026-11-09T03:05:34Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/63",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
-        },
-        {
-          "number": 64,
-          "title": "Bump http-proxy-middleware from 2.0.10 to 2.0.12",
-          "createdAt": "2026-12-02T09:21:43Z",
-          "updatedAt": "2026-12-02T09:21:46Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/64",
-          "compatibilityDisplay": "82%",
-          "compatibilityMin": 82,
-          "compatibilityMax": 82
-        },
-        {
-          "number": 65,
-          "title": "Bump terser from 5.46.0 to 5.51.4",
-          "createdAt": "2026-12-07T05:56:56Z",
-          "updatedAt": "2026-12-07T05:56:57Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/65",
-          "compatibilityDisplay": "85%",
-          "compatibilityMin": 85,
-          "compatibilityMax": 85
-        }
-      ],
-      "ecosystems": [
-        "npm"
-      ],
-      "oldestAlert": "2026-03-03T01:38:53Z"
-    },
-    {
       "repo": "kylifornication-code/ncaa-wrestling-bracket",
       "name": "ncaa-wrestling-bracket",
       "owner": "kylifornication-code",
@@ -860,9 +880,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/36",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "83%",
+          "compatibilityMin": 83,
+          "compatibilityMax": 83
         },
         {
           "number": 37,
@@ -940,9 +960,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/41",
-          "compatibilityDisplay": "13%",
-          "compatibilityMin": 13,
-          "compatibilityMax": 13
+          "compatibilityDisplay": "8%",
+          "compatibilityMin": 8,
+          "compatibilityMax": 8
         },
         {
           "number": 42,
@@ -960,9 +980,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "44%",
-          "compatibilityMin": 44,
-          "compatibilityMax": 44
+          "compatibilityDisplay": "58%",
+          "compatibilityMin": 58,
+          "compatibilityMax": 58
         }
       ],
       "ecosystems": [
@@ -1042,9 +1062,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "83%",
+          "compatibilityMin": 83,
+          "compatibilityMax": 83
         },
         {
           "number": 30,
@@ -1082,9 +1102,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "76%",
-          "compatibilityMin": 76,
-          "compatibilityMax": 76
+          "compatibilityDisplay": "80%",
+          "compatibilityMin": 80,
+          "compatibilityMax": 80
         },
         {
           "number": 32,
