@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T20:33:51.815Z",
+  "generatedAt": "2026-12-10T22:22:12.694Z",
   "summary": {
-    "totalAlerts": 426,
+    "totalAlerts": 427,
     "bySeverity": {
       "critical": 29,
-      "high": 168,
-      "medium": 172,
+      "high": 172,
+      "medium": 169,
       "low": 57,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 324,
+      "npm": 325,
       "pip": 102
     },
-    "totalOpenPRs": 48,
+    "totalOpenPRs": 49,
     "reposAffected": 8,
     "reposWithPRs": 9,
     "reposScanned": 9
@@ -51,9 +51,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/7",
-          "compatibilityDisplay": "58%",
-          "compatibilityMin": 58,
-          "compatibilityMax": 58
+          "compatibilityDisplay": "61%",
+          "compatibilityMin": 61,
+          "compatibilityMax": 61
         },
         {
           "number": 8,
@@ -71,9 +71,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/8",
-          "compatibilityDisplay": "70%",
-          "compatibilityMin": 70,
-          "compatibilityMax": 70
+          "compatibilityDisplay": "71%",
+          "compatibilityMin": 71,
+          "compatibilityMax": 71
         },
         {
           "number": 9,
@@ -107,12 +107,12 @@
       "alertCounts": {
         "critical": 5,
         "high": 14,
-        "medium": 23,
+        "medium": 20,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 49,
-      "openPRs": 5,
+      "totalAlerts": 46,
+      "openPRs": 6,
       "prs": [
         {
           "number": 15,
@@ -138,7 +138,7 @@
           "number": 25,
           "title": "Bump brace-expansion",
           "createdAt": "2026-09-30T05:34:52Z",
-          "updatedAt": "2026-09-30T05:59:02Z",
+          "updatedAt": "2026-12-10T22:21:03Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -158,7 +158,7 @@
           "number": 31,
           "title": "Bump sharp and next",
           "createdAt": "2026-10-30T01:36:42Z",
-          "updatedAt": "2026-11-01T02:10:37Z",
+          "updatedAt": "2026-12-10T22:21:04Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "53%",
-          "compatibilityMin": 53,
-          "compatibilityMax": 53
+          "compatibilityDisplay": "58%",
+          "compatibilityMin": 58,
+          "compatibilityMax": 58
         },
         {
           "number": 34,
@@ -210,9 +210,29 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/34",
-          "compatibilityDisplay": "65%",
-          "compatibilityMin": 65,
-          "compatibilityMax": 65
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
+        },
+        {
+          "number": 36,
+          "title": "Bump @babel/core from 7.29.0 to 7.29.17",
+          "createdAt": "2026-12-10T22:21:15Z",
+          "updatedAt": "2026-12-10T22:21:48Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/36",
+          "compatibilityDisplay": "85%",
+          "compatibilityMin": 85,
+          "compatibilityMax": 85
         }
       ],
       "ecosystems": [
@@ -229,12 +249,12 @@
       "alertCounts": {
         "critical": 5,
         "high": 13,
-        "medium": 22,
+        "medium": 19,
         "low": 2,
         "unknown": 0
       },
-      "totalAlerts": 42,
-      "openPRs": 4,
+      "totalAlerts": 39,
+      "openPRs": 5,
       "prs": [
         {
           "number": 5,
@@ -260,7 +280,7 @@
           "number": 13,
           "title": "build(deps): bump brace-expansion",
           "createdAt": "2026-10-03T07:51:15Z",
-          "updatedAt": "2026-10-08T07:06:44Z",
+          "updatedAt": "2026-12-10T22:21:34Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -280,7 +300,7 @@
           "number": 17,
           "title": "build(deps): bump sharp and next",
           "createdAt": "2026-10-30T01:36:29Z",
-          "updatedAt": "2026-11-01T02:10:52Z",
+          "updatedAt": "2026-12-10T22:21:35Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -312,37 +332,15 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "53%",
-          "compatibilityMin": 53,
-          "compatibilityMax": 53
-        }
-      ],
-      "ecosystems": [
-        "npm"
-      ],
-      "oldestAlert": "2026-05-20T15:06:28Z"
-    },
-    {
-      "repo": "kylifornication-code/astro-career-walking-deck",
-      "name": "astro-career-walking-deck",
-      "owner": "kylifornication-code",
-      "isPrivate": false,
-      "language": "TypeScript",
-      "alertCounts": {
-        "critical": 2,
-        "high": 27,
-        "medium": 25,
-        "low": 9,
-        "unknown": 0
-      },
-      "totalAlerts": 63,
-      "openPRs": 1,
-      "prs": [
+          "compatibilityDisplay": "58%",
+          "compatibilityMin": 58,
+          "compatibilityMax": 58
+        },
         {
-          "number": 15,
-          "title": "Bump astro from 5.18.1 to 6.1.6 in the npm_and_yarn group across 1 directory",
-          "createdAt": "2026-04-21T22:31:48Z",
-          "updatedAt": "2026-04-22T22:25:38Z",
+          "number": 21,
+          "title": "build(deps-dev): bump @babel/core from 7.29.0 to 7.29.17",
+          "createdAt": "2026-12-10T22:21:55Z",
+          "updatedAt": "2026-12-10T22:22:00Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -353,16 +351,16 @@
             "dependencies",
             "javascript"
           ],
-          "url": "https://github.com/kylifornication-code/astro-career-walking-deck/pull/15",
-          "compatibilityDisplay": "43%",
-          "compatibilityMin": 43,
-          "compatibilityMax": 43
+          "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/21",
+          "compatibilityDisplay": "85%",
+          "compatibilityMin": 85,
+          "compatibilityMax": 85
         }
       ],
       "ecosystems": [
         "npm"
       ],
-      "oldestAlert": "2026-04-21T22:25:08Z"
+      "oldestAlert": "2026-05-20T15:06:28Z"
     },
     {
       "repo": "kylifornication-code/thedrizzle",
@@ -372,13 +370,13 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 17,
-        "medium": 16,
+        "high": 21,
+        "medium": 19,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 43,
-      "openPRs": 14,
+      "totalAlerts": 50,
+      "openPRs": 13,
       "prs": [
         {
           "number": 38,
@@ -416,9 +414,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
-          "compatibilityDisplay": "82%",
-          "compatibilityMin": 82,
-          "compatibilityMax": 82
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         },
         {
           "number": 55,
@@ -436,9 +434,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/55",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
         },
         {
           "number": 56,
@@ -456,9 +454,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/56",
-          "compatibilityDisplay": "90%",
-          "compatibilityMin": 90,
-          "compatibilityMax": 90
+          "compatibilityDisplay": "88%",
+          "compatibilityMin": 88,
+          "compatibilityMax": 88
         },
         {
           "number": 57,
@@ -496,9 +494,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/60",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "77%",
+          "compatibilityMin": 77,
+          "compatibilityMax": 77
         },
         {
           "number": 58,
@@ -516,9 +514,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/58",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "84%",
+          "compatibilityMin": 84,
+          "compatibilityMax": 84
         },
         {
           "number": 61,
@@ -536,9 +534,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/61",
-          "compatibilityDisplay": "88%",
-          "compatibilityMin": 88,
-          "compatibilityMax": 88
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         },
         {
           "number": 62,
@@ -576,9 +574,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/63",
-          "compatibilityDisplay": "72%",
-          "compatibilityMin": 72,
-          "compatibilityMax": 72
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 64,
@@ -596,9 +594,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/64",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
         },
         {
           "number": 65,
@@ -616,9 +614,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/65",
-          "compatibilityDisplay": "82%",
-          "compatibilityMin": 82,
-          "compatibilityMax": 82
+          "compatibilityDisplay": "83%",
+          "compatibilityMin": 83,
+          "compatibilityMax": 83
         },
         {
           "number": 66,
@@ -636,15 +634,37 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/66",
-          "compatibilityDisplay": "87%",
-          "compatibilityMin": 87,
-          "compatibilityMax": 87
-        },
+          "compatibilityDisplay": "86%",
+          "compatibilityMin": 86,
+          "compatibilityMax": 86
+        }
+      ],
+      "ecosystems": [
+        "npm"
+      ],
+      "oldestAlert": "2026-03-03T01:38:53Z"
+    },
+    {
+      "repo": "kylifornication-code/astro-career-walking-deck",
+      "name": "astro-career-walking-deck",
+      "owner": "kylifornication-code",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "alertCounts": {
+        "critical": 2,
+        "high": 27,
+        "medium": 25,
+        "low": 9,
+        "unknown": 0
+      },
+      "totalAlerts": 63,
+      "openPRs": 1,
+      "prs": [
         {
-          "number": 67,
-          "title": "Bump cross-spawn from 7.0.6 to 7.1.2",
-          "createdAt": "2026-12-09T13:17:03Z",
-          "updatedAt": "2026-12-09T13:17:05Z",
+          "number": 15,
+          "title": "Bump astro from 5.18.1 to 6.1.6 in the npm_and_yarn group across 1 directory",
+          "createdAt": "2026-04-21T22:31:48Z",
+          "updatedAt": "2026-04-22T22:25:38Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -655,16 +675,16 @@
             "dependencies",
             "javascript"
           ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/67",
-          "compatibilityDisplay": "92%",
-          "compatibilityMin": 92,
-          "compatibilityMax": 92
+          "url": "https://github.com/kylifornication-code/astro-career-walking-deck/pull/15",
+          "compatibilityDisplay": "40%",
+          "compatibilityMin": 40,
+          "compatibilityMax": 40
         }
       ],
       "ecosystems": [
         "npm"
       ],
-      "oldestAlert": "2026-03-03T01:38:53Z"
+      "oldestAlert": "2026-04-21T22:25:08Z"
     },
     {
       "repo": "Buffalo-Drinking-Game/buffalo-drinking-game",
@@ -880,9 +900,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/36",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 37,
@@ -920,9 +940,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/39",
-          "compatibilityDisplay": "75%",
-          "compatibilityMin": 75,
-          "compatibilityMax": 75
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         },
         {
           "number": 40,
@@ -980,9 +1000,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "58%",
-          "compatibilityMin": 58,
-          "compatibilityMax": 58
+          "compatibilityDisplay": "63%",
+          "compatibilityMin": 63,
+          "compatibilityMax": 63
         }
       ],
       "ecosystems": [
@@ -1062,9 +1082,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 30,
@@ -1082,9 +1102,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/30",
-          "compatibilityDisplay": "78%",
-          "compatibilityMin": 78,
-          "compatibilityMax": 78
+          "compatibilityDisplay": "75%",
+          "compatibilityMin": 75,
+          "compatibilityMax": 75
         },
         {
           "number": 31,
@@ -1102,9 +1122,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 32,
