@@ -3599,16 +3599,16 @@
   },
   {
     "date": "2026-12-10",
-    "generatedAt": "2026-12-10T22:22:12.694Z",
-    "totalAlerts": 427,
+    "generatedAt": "2026-12-10T22:31:44.117Z",
+    "totalAlerts": 414,
     "bySeverity": {
       "critical": 29,
-      "high": 172,
-      "medium": 169,
+      "high": 164,
+      "medium": 164,
       "low": 57,
       "unknown": 0
     },
-    "totalOpenPRs": 49,
+    "totalOpenPRs": 44,
     "reposAffected": 8
   }
 ]
