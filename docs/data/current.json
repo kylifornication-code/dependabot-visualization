@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T12:27:19.151Z",
+  "generatedAt": "2026-12-18T23:25:09.012Z",
   "summary": {
-    "totalAlerts": 444,
+    "totalAlerts": 428,
     "bySeverity": {
-      "critical": 32,
-      "high": 164,
-      "medium": 189,
-      "low": 59,
+      "critical": 33,
+      "high": 155,
+      "medium": 187,
+      "low": 53,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 330,
+      "npm": 314,
       "pip": 114
     },
     "totalOpenPRs": 45,
@@ -51,9 +51,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/7",
-          "compatibilityDisplay": "52%",
-          "compatibilityMin": 52,
-          "compatibilityMax": 52
+          "compatibilityDisplay": "51%",
+          "compatibilityMin": 51,
+          "compatibilityMax": 51
         },
         {
           "number": 8,
@@ -107,8 +107,8 @@
       "alertCounts": {
         "critical": 5,
         "high": 14,
-        "medium": 20,
-        "low": 7,
+        "medium": 21,
+        "low": 6,
         "unknown": 0
       },
       "totalAlerts": 46,
@@ -178,7 +178,7 @@
           "number": 33,
           "title": "Bump next from 16.2.6 to 16.4.5",
           "createdAt": "2026-11-18T03:48:13Z",
-          "updatedAt": "2026-11-18T03:48:48Z",
+          "updatedAt": "2026-12-18T23:20:42Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "51%",
-          "compatibilityMin": 51,
-          "compatibilityMax": 51
+          "compatibilityDisplay": "50%",
+          "compatibilityMin": 50,
+          "compatibilityMax": 50
         },
         {
           "number": 34,
@@ -215,10 +215,10 @@
           "compatibilityMax": 74
         },
         {
-          "number": 36,
-          "title": "Bump @babel/core from 7.29.0 to 7.29.17",
-          "createdAt": "2026-12-10T22:21:15Z",
-          "updatedAt": "2026-12-10T22:21:48Z",
+          "number": 37,
+          "title": "Bump semver from 7.7.4 to 7.8.6",
+          "createdAt": "2026-12-18T23:20:50Z",
+          "updatedAt": "2026-12-18T23:21:25Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -229,10 +229,10 @@
             "dependencies",
             "javascript"
           ],
-          "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/36",
-          "compatibilityDisplay": "84%",
-          "compatibilityMin": 84,
-          "compatibilityMax": 84
+          "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/37",
+          "compatibilityDisplay": "76%",
+          "compatibilityMin": 76,
+          "compatibilityMax": 76
         }
       ],
       "ecosystems": [
@@ -249,8 +249,8 @@
       "alertCounts": {
         "critical": 5,
         "high": 13,
-        "medium": 19,
-        "low": 2,
+        "medium": 20,
+        "low": 1,
         "unknown": 0
       },
       "totalAlerts": 39,
@@ -320,7 +320,7 @@
           "number": 19,
           "title": "build(deps): bump next from 16.2.6 to 16.4.5",
           "createdAt": "2026-11-18T03:45:44Z",
-          "updatedAt": "2026-11-18T03:46:15Z",
+          "updatedAt": "2026-12-18T23:21:34Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -332,15 +332,15 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "51%",
-          "compatibilityMin": 51,
-          "compatibilityMax": 51
+          "compatibilityDisplay": "50%",
+          "compatibilityMin": 50,
+          "compatibilityMax": 50
         },
         {
-          "number": 21,
-          "title": "build(deps-dev): bump @babel/core from 7.29.0 to 7.29.17",
-          "createdAt": "2026-12-10T22:21:55Z",
-          "updatedAt": "2026-12-10T22:22:21Z",
+          "number": 22,
+          "title": "build(deps-dev): bump semver from 7.7.4 to 7.8.6",
+          "createdAt": "2026-12-18T23:21:31Z",
+          "updatedAt": "2026-12-18T23:21:51Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -351,10 +351,10 @@
             "dependencies",
             "javascript"
           ],
-          "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/21",
-          "compatibilityDisplay": "84%",
-          "compatibilityMin": 84,
-          "compatibilityMax": 84
+          "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/22",
+          "compatibilityDisplay": "76%",
+          "compatibilityMin": 76,
+          "compatibilityMax": 76
         }
       ],
       "ecosystems": [
@@ -534,8 +534,8 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 13,
-        "medium": 14,
+        "high": 12,
+        "medium": 15,
         "low": 7,
         "unknown": 0
       },
@@ -643,26 +643,6 @@
           "compatibilityMax": null
         },
         {
-          "number": 63,
-          "title": "Bump joi from 17.13.7 to 17.13.9",
-          "createdAt": "2026-11-05T00:24:16Z",
-          "updatedAt": "2026-12-10T22:22:02Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/63",
-          "compatibilityDisplay": "84%",
-          "compatibilityMin": 84,
-          "compatibilityMax": 84
-        },
-        {
           "number": 68,
           "title": "Bump follow-redirects from 1.16.0 to 1.16.3",
           "createdAt": "2026-12-10T22:22:00Z",
@@ -701,6 +681,26 @@
           "compatibilityDisplay": "84%",
           "compatibilityMin": 84,
           "compatibilityMax": 84
+        },
+        {
+          "number": 70,
+          "title": "build(deps): Bump semver from 6.3.1 to 6.3.2",
+          "createdAt": "2026-12-18T23:23:33Z",
+          "updatedAt": "2026-12-18T23:23:33Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/70",
+          "compatibilityDisplay": "85%",
+          "compatibilityMin": 85,
+          "compatibilityMax": 85
         }
       ],
       "ecosystems": [
@@ -709,161 +709,19 @@
       "oldestAlert": "2026-03-03T01:38:53Z"
     },
     {
-      "repo": "kylifornication-code/lennys-podcast-recapper",
-      "name": "lennys-podcast-recapper",
-      "owner": "kylifornication-code",
-      "isPrivate": false,
-      "language": "Python",
-      "alertCounts": {
-        "critical": 2,
-        "high": 11,
-        "medium": 17,
-        "low": 6,
-        "unknown": 0
-      },
-      "totalAlerts": 36,
-      "openPRs": 6,
-      "prs": [
-        {
-          "number": 26,
-          "title": "Bump devalue from 5.8.1 to 5.9.4",
-          "createdAt": "2026-10-08T07:03:41Z",
-          "updatedAt": "2026-10-09T19:18:21Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/26",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
-        },
-        {
-          "number": 28,
-          "title": "Bump sharp and astro",
-          "createdAt": "2026-10-08T07:03:53Z",
-          "updatedAt": "2026-10-09T19:17:31Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/28",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 29,
-          "title": "Bump smol-toml from 1.8.0 to 1.9.0",
-          "createdAt": "2026-10-08T07:03:54Z",
-          "updatedAt": "2026-10-09T19:17:06Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
-        },
-        {
-          "number": 31,
-          "title": "Bump zod from 4.3.6 to 4.6.7",
-          "createdAt": "2026-10-30T01:37:22Z",
-          "updatedAt": "2026-10-31T22:21:06Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "78%",
-          "compatibilityMin": 78,
-          "compatibilityMax": 78
-        },
-        {
-          "number": 32,
-          "title": "Bump astro from 6.1.10 to 7.4.7",
-          "createdAt": "2026-11-13T23:50:04Z",
-          "updatedAt": "2026-12-10T22:30:47Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/32",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 33,
-          "title": "Bump vite from 7.3.6 to 7.3.8",
-          "createdAt": "2026-12-17T10:50:07Z",
-          "updatedAt": "2026-12-17T10:50:08Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "74%",
-          "compatibilityMin": 74,
-          "compatibilityMax": 74
-        }
-      ],
-      "ecosystems": [
-        "npm"
-      ],
-      "oldestAlert": "2026-06-12T22:32:16Z"
-    },
-    {
       "repo": "kylifornication-code/ncaa-wrestling-bracket",
       "name": "ncaa-wrestling-bracket",
       "owner": "kylifornication-code",
       "isPrivate": false,
       "language": "JavaScript",
       "alertCounts": {
-        "critical": 1,
-        "high": 14,
-        "medium": 21,
-        "low": 11,
+        "critical": 2,
+        "high": 10,
+        "medium": 19,
+        "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 47,
+      "totalAlerts": 40,
       "openPRs": 9,
       "prs": [
         {
@@ -907,30 +765,10 @@
           "compatibilityMax": null
         },
         {
-          "number": 34,
-          "title": "Bump devalue from 5.8.1 to 5.9.4",
-          "createdAt": "2026-10-08T07:01:07Z",
-          "updatedAt": "2026-10-09T19:19:57Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/34",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
-        },
-        {
           "number": 36,
           "title": "Bump smol-toml from 1.8.0 to 1.9.0",
           "createdAt": "2026-10-08T07:01:08Z",
-          "updatedAt": "2026-10-09T19:19:10Z",
+          "updatedAt": "2026-12-18T23:23:00Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -942,15 +780,15 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/36",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
         },
         {
           "number": 37,
           "title": "Bump sharp and astro",
           "createdAt": "2026-10-08T07:01:24Z",
-          "updatedAt": "2026-10-09T19:18:46Z",
+          "updatedAt": "2026-12-18T23:23:01Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -967,30 +805,10 @@
           "compatibilityMax": null
         },
         {
-          "number": 39,
-          "title": "Bump vite from 6.4.3 to 6.4.5",
-          "createdAt": "2026-10-30T01:37:19Z",
-          "updatedAt": "2026-11-01T03:07:58Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/39",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
-        },
-        {
           "number": 40,
           "title": "Bump zod and astro",
           "createdAt": "2026-10-30T01:37:29Z",
-          "updatedAt": "2026-11-01T03:07:42Z",
+          "updatedAt": "2026-12-18T23:23:03Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -1010,7 +828,7 @@
           "number": 41,
           "title": "Bump astro from 5.18.1 to 7.4.7",
           "createdAt": "2026-11-13T23:26:43Z",
-          "updatedAt": "2026-11-13T23:26:47Z",
+          "updatedAt": "2026-12-18T23:23:04Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -1045,12 +863,194 @@
           "compatibilityDisplay": "67%",
           "compatibilityMin": 67,
           "compatibilityMax": 67
+        },
+        {
+          "number": 43,
+          "title": "Bump vite from 6.4.3 to 6.4.6",
+          "createdAt": "2026-12-18T23:23:02Z",
+          "updatedAt": "2026-12-18T23:23:03Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/43",
+          "compatibilityDisplay": "75%",
+          "compatibilityMin": 75,
+          "compatibilityMax": 75
+        },
+        {
+          "number": 44,
+          "title": "Bump semver from 7.7.4 to 7.8.6",
+          "createdAt": "2026-12-18T23:23:08Z",
+          "updatedAt": "2026-12-18T23:23:09Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/44",
+          "compatibilityDisplay": "76%",
+          "compatibilityMin": 76,
+          "compatibilityMax": 76
         }
       ],
       "ecosystems": [
         "npm"
       ],
       "oldestAlert": "2026-03-26T02:37:09Z"
+    },
+    {
+      "repo": "kylifornication-code/lennys-podcast-recapper",
+      "name": "lennys-podcast-recapper",
+      "owner": "kylifornication-code",
+      "isPrivate": false,
+      "language": "Python",
+      "alertCounts": {
+        "critical": 2,
+        "high": 7,
+        "medium": 14,
+        "low": 4,
+        "unknown": 0
+      },
+      "totalAlerts": 27,
+      "openPRs": 6,
+      "prs": [
+        {
+          "number": 28,
+          "title": "Bump sharp and astro",
+          "createdAt": "2026-10-08T07:03:53Z",
+          "updatedAt": "2026-12-18T23:21:41Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/28",
+          "compatibilityDisplay": null,
+          "compatibilityMin": null,
+          "compatibilityMax": null
+        },
+        {
+          "number": 29,
+          "title": "Bump smol-toml from 1.8.0 to 1.9.0",
+          "createdAt": "2026-10-08T07:03:54Z",
+          "updatedAt": "2026-12-18T23:21:43Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
+          "compatibilityDisplay": "82%",
+          "compatibilityMin": 82,
+          "compatibilityMax": 82
+        },
+        {
+          "number": 31,
+          "title": "Bump zod from 4.3.6 to 4.6.7",
+          "createdAt": "2026-10-30T01:37:22Z",
+          "updatedAt": "2026-12-18T23:21:43Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
+        },
+        {
+          "number": 32,
+          "title": "Bump astro from 6.1.10 to 7.4.7",
+          "createdAt": "2026-11-13T23:50:04Z",
+          "updatedAt": "2026-12-18T23:21:44Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/32",
+          "compatibilityDisplay": null,
+          "compatibilityMin": null,
+          "compatibilityMax": null
+        },
+        {
+          "number": 33,
+          "title": "Bump vite from 7.3.6 to 7.3.8",
+          "createdAt": "2026-12-17T10:50:07Z",
+          "updatedAt": "2026-12-17T10:50:08Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
+          "compatibilityDisplay": "74%",
+          "compatibilityMin": 74,
+          "compatibilityMax": 74
+        },
+        {
+          "number": 34,
+          "title": "Bump semver from 7.7.4 to 7.8.6",
+          "createdAt": "2026-12-18T23:21:56Z",
+          "updatedAt": "2026-12-18T23:21:56Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/34",
+          "compatibilityDisplay": "76%",
+          "compatibilityMin": 76,
+          "compatibilityMax": 76
+        }
+      ],
+      "ecosystems": [
+        "npm"
+      ],
+      "oldestAlert": "2026-06-12T22:32:16Z"
     },
     {
       "repo": "kylifornication-code/the-comeback",
@@ -1084,9 +1084,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-comeback/pull/1",
-          "compatibilityDisplay": "67%",
-          "compatibilityMin": 67,
-          "compatibilityMax": 67
+          "compatibilityDisplay": "69%",
+          "compatibilityMin": 69,
+          "compatibilityMax": 69
         }
       ],
       "ecosystems": [
