@@ -1,14 +1,14 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T13:39:51.809Z",
-  "totalAlerts": 453,
+  "generatedAt": "2026-12-24T20:18:40.051Z",
+  "totalAlerts": 454,
   "bySeverity": {
     "critical": 34,
-    "high": 166,
+    "high": 167,
     "medium": 200,
     "low": 53,
     "unknown": 0
   },
-  "totalOpenPRs": 50,
+  "totalOpenPRs": 39,
   "reposAffected": 9
 }

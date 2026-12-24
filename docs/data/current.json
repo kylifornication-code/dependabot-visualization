@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T13:39:51.809Z",
+  "generatedAt": "2026-12-24T20:18:40.051Z",
   "summary": {
-    "totalAlerts": 453,
+    "totalAlerts": 454,
     "bySeverity": {
       "critical": 34,
-      "high": 166,
+      "high": 167,
       "medium": 200,
       "low": 53,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 337,
+      "npm": 338,
       "pip": 116
     },
-    "totalOpenPRs": 50,
+    "totalOpenPRs": 39,
     "reposAffected": 9,
     "reposWithPRs": 10,
     "reposScanned": 10
@@ -107,12 +107,12 @@
       "alertCounts": {
         "critical": 5,
         "high": 14,
-        "medium": 21,
+        "medium": 20,
         "low": 6,
         "unknown": 0
       },
-      "totalAlerts": 46,
-      "openPRs": 6,
+      "totalAlerts": 45,
+      "openPRs": 5,
       "prs": [
         {
           "number": 15,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "56%",
-          "compatibilityMin": 56,
-          "compatibilityMax": 56
+          "compatibilityDisplay": "57%",
+          "compatibilityMin": 57,
+          "compatibilityMax": 57
         },
         {
           "number": 34,
@@ -210,29 +210,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/34",
-          "compatibilityDisplay": "73%",
-          "compatibilityMin": 73,
-          "compatibilityMax": 73
-        },
-        {
-          "number": 37,
-          "title": "Bump semver from 7.7.4 to 7.8.6",
-          "createdAt": "2026-12-18T23:20:50Z",
-          "updatedAt": "2026-12-18T23:21:25Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/37",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "74%",
+          "compatibilityMin": 74,
+          "compatibilityMax": 74
         }
       ],
       "ecosystems": [
@@ -249,12 +229,12 @@
       "alertCounts": {
         "critical": 5,
         "high": 13,
-        "medium": 20,
+        "medium": 19,
         "low": 1,
         "unknown": 0
       },
-      "totalAlerts": 39,
-      "openPRs": 5,
+      "totalAlerts": 38,
+      "openPRs": 4,
       "prs": [
         {
           "number": 5,
@@ -332,29 +312,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "56%",
-          "compatibilityMin": 56,
-          "compatibilityMax": 56
-        },
-        {
-          "number": 22,
-          "title": "build(deps-dev): bump semver from 7.7.4 to 7.8.6",
-          "createdAt": "2026-12-18T23:21:31Z",
-          "updatedAt": "2026-12-18T23:21:51Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/22",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "57%",
+          "compatibilityMin": 57,
+          "compatibilityMax": 57
         }
       ],
       "ecosystems": [
@@ -534,13 +494,13 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 15,
+        "high": 14,
         "medium": 19,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 44,
-      "openPRs": 9,
+      "totalAlerts": 43,
+      "openPRs": 6,
       "prs": [
         {
           "number": 38,
@@ -643,46 +603,6 @@
           "compatibilityMax": 73
         },
         {
-          "number": 69,
-          "title": "Bump webpack-dev-middleware from 7.4.5 to 7.4.6",
-          "createdAt": "2026-12-10T22:22:08Z",
-          "updatedAt": "2026-12-10T22:22:08Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/69",
-          "compatibilityDisplay": "84%",
-          "compatibilityMin": 84,
-          "compatibilityMax": 84
-        },
-        {
-          "number": 70,
-          "title": "build(deps): Bump semver from 6.3.1 to 6.3.2",
-          "createdAt": "2026-12-18T23:23:33Z",
-          "updatedAt": "2026-12-18T23:23:33Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/70",
-          "compatibilityDisplay": "86%",
-          "compatibilityMin": 86,
-          "compatibilityMax": 86
-        },
-        {
           "number": 71,
           "title": "build(deps): Bump postcss-selector-parser from 7.1.1 to 7.2.1",
           "createdAt": "2026-12-23T05:22:09Z",
@@ -698,29 +618,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/71",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
-        },
-        {
-          "number": 72,
-          "title": "build(deps): Bump http-cache-semantics from 4.2.0 to 4.3.0",
-          "createdAt": "2026-12-24T01:04:27Z",
-          "updatedAt": "2026-12-24T01:04:27Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/thedrizzle/pull/72",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "80%",
+          "compatibilityMin": 80,
+          "compatibilityMax": 80
         }
       ],
       "ecosystems": [
@@ -736,13 +636,13 @@
       "language": "JavaScript",
       "alertCounts": {
         "critical": 2,
-        "high": 12,
-        "medium": 20,
+        "high": 13,
+        "medium": 21,
         "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 43,
-      "openPRs": 11,
+      "totalAlerts": 45,
+      "openPRs": 8,
       "prs": [
         {
           "number": 3,
@@ -783,26 +683,6 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
-        },
-        {
-          "number": 36,
-          "title": "Bump smol-toml from 1.8.0 to 1.9.0",
-          "createdAt": "2026-10-08T07:01:08Z",
-          "updatedAt": "2026-12-18T23:23:00Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/36",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
         },
         {
           "number": 37,
@@ -860,9 +740,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/41",
-          "compatibilityDisplay": "19%",
-          "compatibilityMin": 19,
-          "compatibilityMax": 19
+          "compatibilityDisplay": "21%",
+          "compatibilityMin": 21,
+          "compatibilityMax": 21
         },
         {
           "number": 42,
@@ -880,9 +760,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "66%",
-          "compatibilityMin": 66,
-          "compatibilityMax": 66
+          "compatibilityDisplay": "73%",
+          "compatibilityMin": 73,
+          "compatibilityMax": 73
         },
         {
           "number": 43,
@@ -905,30 +785,10 @@
           "compatibilityMax": 71
         },
         {
-          "number": 44,
-          "title": "Bump semver from 7.7.4 to 7.8.6",
-          "createdAt": "2026-12-18T23:23:08Z",
-          "updatedAt": "2026-12-18T23:23:09Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/44",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
-        },
-        {
           "number": 45,
           "title": "Bump parse5, hast-util-from-html and hast-util-raw",
           "createdAt": "2026-12-23T01:55:49Z",
-          "updatedAt": "2026-12-23T01:55:50Z",
+          "updatedAt": "2026-12-24T20:17:14Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -943,26 +803,6 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
-        },
-        {
-          "number": 46,
-          "title": "Bump http-cache-semantics from 4.2.0 to 4.3.0",
-          "createdAt": "2026-12-24T03:01:25Z",
-          "updatedAt": "2026-12-24T03:01:25Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/46",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -978,13 +818,13 @@
       "language": "Python",
       "alertCounts": {
         "critical": 2,
-        "high": 9,
-        "medium": 15,
+        "high": 10,
+        "medium": 16,
         "low": 4,
         "unknown": 0
       },
-      "totalAlerts": 30,
-      "openPRs": 8,
+      "totalAlerts": 32,
+      "openPRs": 5,
       "prs": [
         {
           "number": 28,
@@ -1005,26 +845,6 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
-        },
-        {
-          "number": 29,
-          "title": "Bump smol-toml from 1.8.0 to 1.9.0",
-          "createdAt": "2026-10-08T07:03:54Z",
-          "updatedAt": "2026-12-18T23:21:43Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
         },
         {
           "number": 31,
@@ -1082,35 +902,15 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "75%",
-          "compatibilityMin": 75,
-          "compatibilityMax": 75
-        },
-        {
-          "number": 34,
-          "title": "Bump semver from 7.7.4 to 7.8.6",
-          "createdAt": "2026-12-18T23:21:56Z",
-          "updatedAt": "2026-12-18T23:21:56Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/34",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
+          "compatibilityDisplay": "73%",
+          "compatibilityMin": 73,
+          "compatibilityMax": 73
         },
         {
           "number": 35,
           "title": "Bump parse5, hast-util-from-html and hast-util-raw",
           "createdAt": "2026-12-23T01:53:27Z",
-          "updatedAt": "2026-12-23T01:53:27Z",
+          "updatedAt": "2026-12-24T20:17:42Z",
           "isDependabot": true,
           "isSecurityUpdate": false,
           "autoMergeEnabled": false,
@@ -1125,26 +925,6 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
-        },
-        {
-          "number": 36,
-          "title": "Bump http-cache-semantics from 4.2.0 to 4.3.0",
-          "createdAt": "2026-12-24T03:03:45Z",
-          "updatedAt": "2026-12-24T03:03:46Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/36",
-          "compatibilityDisplay": "81%",
-          "compatibilityMin": 81,
-          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
