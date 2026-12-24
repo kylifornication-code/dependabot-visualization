@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T13:32:30.515Z",
+  "generatedAt": "2026-12-24T13:39:51.809Z",
   "summary": {
-    "totalAlerts": 439,
+    "totalAlerts": 453,
     "bySeverity": {
       "critical": 34,
-      "high": 160,
-      "medium": 192,
+      "high": 166,
+      "medium": 200,
       "low": 53,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 323,
+      "npm": 337,
       "pip": 116
     },
-    "totalOpenPRs": 47,
+    "totalOpenPRs": 50,
     "reposAffected": 9,
     "reposWithPRs": 10,
     "reposScanned": 10
@@ -51,9 +51,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/7",
-          "compatibilityDisplay": "54%",
-          "compatibilityMin": 54,
-          "compatibilityMax": 54
+          "compatibilityDisplay": "56%",
+          "compatibilityMin": 56,
+          "compatibilityMax": 56
         },
         {
           "number": 8,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "54%",
-          "compatibilityMin": 54,
-          "compatibilityMax": 54
+          "compatibilityDisplay": "56%",
+          "compatibilityMin": 56,
+          "compatibilityMax": 56
         },
         {
           "number": 34,
@@ -230,9 +230,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/37",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -332,9 +332,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "54%",
-          "compatibilityMin": 54,
-          "compatibilityMax": 54
+          "compatibilityDisplay": "56%",
+          "compatibilityMin": 56,
+          "compatibilityMax": 56
         },
         {
           "number": 22,
@@ -352,9 +352,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/22",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -370,12 +370,12 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 28,
-        "medium": 29,
+        "high": 29,
+        "medium": 30,
         "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 69,
+      "totalAlerts": 71,
       "openPRs": 1,
       "prs": [
         {
@@ -394,9 +394,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/astro-career-walking-deck/pull/15",
-          "compatibilityDisplay": "40%",
-          "compatibilityMin": 40,
-          "compatibilityMax": 40
+          "compatibilityDisplay": "41%",
+          "compatibilityMin": 41,
+          "compatibilityMax": 41
         }
       ],
       "ecosystems": [
@@ -412,12 +412,12 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 23,
-        "medium": 24,
+        "high": 24,
+        "medium": 25,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 57,
+      "totalAlerts": 59,
       "openPRs": 5,
       "prs": [
         {
@@ -516,9 +516,9 @@
             "javascript"
           ],
           "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/41",
-          "compatibilityDisplay": "67%",
-          "compatibilityMin": 67,
-          "compatibilityMax": 67
+          "compatibilityDisplay": "60%",
+          "compatibilityMin": 60,
+          "compatibilityMax": 60
         }
       ],
       "ecosystems": [
@@ -534,13 +534,13 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 13,
-        "medium": 16,
+        "high": 15,
+        "medium": 19,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 39,
-      "openPRs": 8,
+      "totalAlerts": 44,
+      "openPRs": 9,
       "prs": [
         {
           "number": 38,
@@ -578,9 +578,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 60,
@@ -698,9 +698,29 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/71",
-          "compatibilityDisplay": "77%",
-          "compatibilityMin": 77,
-          "compatibilityMax": 77
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
+        },
+        {
+          "number": 72,
+          "title": "build(deps): Bump http-cache-semantics from 4.2.0 to 4.3.0",
+          "createdAt": "2026-12-24T01:04:27Z",
+          "updatedAt": "2026-12-24T01:04:27Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/thedrizzle/pull/72",
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -716,13 +736,13 @@
       "language": "JavaScript",
       "alertCounts": {
         "critical": 2,
-        "high": 11,
-        "medium": 19,
+        "high": 12,
+        "medium": 20,
         "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 41,
-      "openPRs": 10,
+      "totalAlerts": 43,
+      "openPRs": 11,
       "prs": [
         {
           "number": 3,
@@ -780,9 +800,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/36",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         },
         {
           "number": 37,
@@ -880,9 +900,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/43",
-          "compatibilityDisplay": "70%",
-          "compatibilityMin": 70,
-          "compatibilityMax": 70
+          "compatibilityDisplay": "71%",
+          "compatibilityMin": 71,
+          "compatibilityMax": 71
         },
         {
           "number": 44,
@@ -900,9 +920,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/44",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         },
         {
           "number": 45,
@@ -923,6 +943,26 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
+        },
+        {
+          "number": 46,
+          "title": "Bump http-cache-semantics from 4.2.0 to 4.3.0",
+          "createdAt": "2026-12-24T03:01:25Z",
+          "updatedAt": "2026-12-24T03:01:25Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/46",
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -938,13 +978,13 @@
       "language": "Python",
       "alertCounts": {
         "critical": 2,
-        "high": 8,
-        "medium": 14,
+        "high": 9,
+        "medium": 15,
         "low": 4,
         "unknown": 0
       },
-      "totalAlerts": 28,
-      "openPRs": 7,
+      "totalAlerts": 30,
+      "openPRs": 8,
       "prs": [
         {
           "number": 28,
@@ -982,9 +1022,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/29",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         },
         {
           "number": 31,
@@ -1042,9 +1082,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "76%",
-          "compatibilityMin": 76,
-          "compatibilityMax": 76
+          "compatibilityDisplay": "75%",
+          "compatibilityMin": 75,
+          "compatibilityMax": 75
         },
         {
           "number": 34,
@@ -1062,9 +1102,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/34",
-          "compatibilityDisplay": "83%",
-          "compatibilityMin": 83,
-          "compatibilityMax": 83
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         },
         {
           "number": 35,
@@ -1085,6 +1125,26 @@
           "compatibilityDisplay": null,
           "compatibilityMin": null,
           "compatibilityMax": null
+        },
+        {
+          "number": 36,
+          "title": "Bump http-cache-semantics from 4.2.0 to 4.3.0",
+          "createdAt": "2026-12-24T03:03:45Z",
+          "updatedAt": "2026-12-24T03:03:46Z",
+          "isDependabot": true,
+          "isSecurityUpdate": false,
+          "autoMergeEnabled": false,
+          "mergeable": null,
+          "mergeableState": "unknown",
+          "isDraft": false,
+          "labels": [
+            "dependencies",
+            "javascript"
+          ],
+          "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/36",
+          "compatibilityDisplay": "81%",
+          "compatibilityMin": 81,
+          "compatibilityMax": 81
         }
       ],
       "ecosystems": [
@@ -1101,11 +1161,11 @@
       "alertCounts": {
         "critical": 1,
         "high": 0,
-        "medium": 3,
+        "medium": 4,
         "low": 0,
         "unknown": 0
       },
-      "totalAlerts": 4,
+      "totalAlerts": 5,
       "openPRs": 1,
       "prs": [
         {
@@ -1124,9 +1184,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-comeback/pull/1",
-          "compatibilityDisplay": "72%",
-          "compatibilityMin": 72,
-          "compatibilityMax": 72
+          "compatibilityDisplay": "70%",
+          "compatibilityMin": 70,
+          "compatibilityMax": 70
         }
       ],
       "ecosystems": [
