@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T13:30:24.295Z",
+  "generatedAt": "2026-12-26T12:48:58.457Z",
   "summary": {
-    "totalAlerts": 454,
+    "totalAlerts": 457,
     "bySeverity": {
       "critical": 34,
-      "high": 167,
+      "high": 170,
       "medium": 200,
       "low": 53,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 338,
+      "npm": 341,
       "pip": 116
     },
     "totalOpenPRs": 39,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "57%",
-          "compatibilityMin": 57,
-          "compatibilityMax": 57
+          "compatibilityDisplay": "60%",
+          "compatibilityMin": 60,
+          "compatibilityMax": 60
         },
         {
           "number": 34,
@@ -210,9 +210,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/34",
-          "compatibilityDisplay": "74%",
-          "compatibilityMin": 74,
-          "compatibilityMax": 74
+          "compatibilityDisplay": "75%",
+          "compatibilityMin": 75,
+          "compatibilityMax": 75
         }
       ],
       "ecosystems": [
@@ -312,9 +312,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "57%",
-          "compatibilityMin": 57,
-          "compatibilityMax": 57
+          "compatibilityDisplay": "60%",
+          "compatibilityMin": 60,
+          "compatibilityMax": 60
         }
       ],
       "ecosystems": [
@@ -330,12 +330,12 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 29,
+        "high": 30,
         "medium": 30,
         "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 71,
+      "totalAlerts": 72,
       "openPRs": 1,
       "prs": [
         {
@@ -354,9 +354,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/astro-career-walking-deck/pull/15",
-          "compatibilityDisplay": "40%",
-          "compatibilityMin": 40,
-          "compatibilityMax": 40
+          "compatibilityDisplay": "41%",
+          "compatibilityMin": 41,
+          "compatibilityMax": 41
         }
       ],
       "ecosystems": [
@@ -372,12 +372,12 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 3,
-        "high": 24,
+        "high": 25,
         "medium": 25,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 59,
+      "totalAlerts": 60,
       "openPRs": 5,
       "prs": [
         {
@@ -538,9 +538,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
-          "compatibilityDisplay": "78%",
-          "compatibilityMin": 78,
-          "compatibilityMax": 78
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 60,
@@ -598,9 +598,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/68",
-          "compatibilityDisplay": "71%",
-          "compatibilityMin": 71,
-          "compatibilityMax": 71
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         },
         {
           "number": 71,
@@ -618,9 +618,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/71",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
+          "compatibilityDisplay": "77%",
+          "compatibilityMin": 77,
+          "compatibilityMax": 77
         }
       ],
       "ecosystems": [
@@ -760,9 +760,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "73%",
-          "compatibilityMin": 73,
-          "compatibilityMax": 73
+          "compatibilityDisplay": "71%",
+          "compatibilityMin": 71,
+          "compatibilityMax": 71
         },
         {
           "number": 43,
@@ -780,9 +780,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/43",
-          "compatibilityDisplay": "71%",
-          "compatibilityMin": 71,
-          "compatibilityMax": 71
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         },
         {
           "number": 45,
@@ -862,9 +862,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "80%",
-          "compatibilityMin": 80,
-          "compatibilityMax": 80
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 32,
@@ -902,9 +902,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "73%",
-          "compatibilityMin": 73,
-          "compatibilityMax": 73
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         },
         {
           "number": 35,
@@ -940,12 +940,12 @@
       "language": "TypeScript",
       "alertCounts": {
         "critical": 1,
-        "high": 0,
+        "high": 1,
         "medium": 4,
         "low": 0,
         "unknown": 0
       },
-      "totalAlerts": 5,
+      "totalAlerts": 6,
       "openPRs": 1,
       "prs": [
         {
@@ -964,9 +964,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-comeback/pull/1",
-          "compatibilityDisplay": "70%",
-          "compatibilityMin": 70,
-          "compatibilityMax": 70
+          "compatibilityDisplay": "71%",
+          "compatibilityMin": 71,
+          "compatibilityMax": 71
         }
       ],
       "ecosystems": [
