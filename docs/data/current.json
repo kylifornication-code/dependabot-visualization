@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T12:48:58.457Z",
+  "generatedAt": "2026-12-27T12:59:32.964Z",
   "summary": {
-    "totalAlerts": 457,
+    "totalAlerts": 459,
     "bySeverity": {
       "critical": 34,
       "high": 170,
-      "medium": 200,
+      "medium": 202,
       "low": 53,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 341,
+      "npm": 343,
       "pip": 116
     },
     "totalOpenPRs": 39,
@@ -331,11 +331,11 @@
       "alertCounts": {
         "critical": 3,
         "high": 30,
-        "medium": 30,
+        "medium": 31,
         "low": 9,
         "unknown": 0
       },
-      "totalAlerts": 72,
+      "totalAlerts": 73,
       "openPRs": 1,
       "prs": [
         {
@@ -373,11 +373,11 @@
       "alertCounts": {
         "critical": 3,
         "high": 25,
-        "medium": 25,
+        "medium": 26,
         "low": 7,
         "unknown": 0
       },
-      "totalAlerts": 60,
+      "totalAlerts": 61,
       "openPRs": 5,
       "prs": [
         {
@@ -538,9 +538,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/46",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         },
         {
           "number": 60,
@@ -558,9 +558,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/60",
-          "compatibilityDisplay": "78%",
-          "compatibilityMin": 78,
-          "compatibilityMax": 78
+          "compatibilityDisplay": "77%",
+          "compatibilityMin": 77,
+          "compatibilityMax": 77
         },
         {
           "number": 62,
@@ -598,9 +598,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/68",
-          "compatibilityDisplay": "72%",
-          "compatibilityMin": 72,
-          "compatibilityMax": 72
+          "compatibilityDisplay": "71%",
+          "compatibilityMin": 71,
+          "compatibilityMax": 71
         },
         {
           "number": 71,
@@ -618,9 +618,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/71",
-          "compatibilityDisplay": "77%",
-          "compatibilityMin": 77,
-          "compatibilityMax": 77
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         }
       ],
       "ecosystems": [
@@ -740,9 +740,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/41",
-          "compatibilityDisplay": "20%",
-          "compatibilityMin": 20,
-          "compatibilityMax": 20
+          "compatibilityDisplay": "19%",
+          "compatibilityMin": 19,
+          "compatibilityMax": 19
         },
         {
           "number": 42,
@@ -760,9 +760,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "71%",
-          "compatibilityMin": 71,
-          "compatibilityMax": 71
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 43,
@@ -780,9 +780,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/43",
-          "compatibilityDisplay": "72%",
-          "compatibilityMin": 72,
-          "compatibilityMax": 72
+          "compatibilityDisplay": "70%",
+          "compatibilityMin": 70,
+          "compatibilityMax": 70
         },
         {
           "number": 45,
@@ -862,9 +862,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         },
         {
           "number": 32,
@@ -902,9 +902,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "72%",
-          "compatibilityMin": 72,
-          "compatibilityMax": 72
+          "compatibilityDisplay": "74%",
+          "compatibilityMin": 74,
+          "compatibilityMax": 74
         },
         {
           "number": 35,
