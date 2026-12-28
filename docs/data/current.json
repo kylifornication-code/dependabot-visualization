@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T12:59:32.964Z",
+  "generatedAt": "2026-12-28T16:13:40.514Z",
   "summary": {
-    "totalAlerts": 459,
+    "totalAlerts": 398,
     "bySeverity": {
-      "critical": 34,
-      "high": 170,
-      "medium": 202,
-      "low": 53,
+      "critical": 31,
+      "high": 145,
+      "medium": 176,
+      "low": 46,
       "unknown": 0
     },
     "byEcosystem": {
-      "npm": 343,
+      "npm": 282,
       "pip": 116
     },
-    "totalOpenPRs": 39,
-    "reposAffected": 9,
-    "reposWithPRs": 10,
-    "reposScanned": 10
+    "totalOpenPRs": 34,
+    "reposAffected": 8,
+    "reposWithPRs": 9,
+    "reposScanned": 9
   },
   "repos": [
     {
@@ -51,9 +51,9 @@
             "python"
           ],
           "url": "https://github.com/kylifornication-code/training-requests/pull/7",
-          "compatibilityDisplay": "54%",
-          "compatibilityMin": 54,
-          "compatibilityMax": 54
+          "compatibilityDisplay": "55%",
+          "compatibilityMin": 55,
+          "compatibilityMax": 55
         },
         {
           "number": 8,
@@ -190,9 +190,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/33",
-          "compatibilityDisplay": "60%",
-          "compatibilityMin": 60,
-          "compatibilityMax": 60
+          "compatibilityDisplay": "61%",
+          "compatibilityMin": 61,
+          "compatibilityMax": 61
         },
         {
           "number": 34,
@@ -210,9 +210,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ai-fluency-for-teams/pull/34",
-          "compatibilityDisplay": "75%",
-          "compatibilityMin": 75,
-          "compatibilityMax": 75
+          "compatibilityDisplay": "73%",
+          "compatibilityMin": 73,
+          "compatibilityMax": 73
         }
       ],
       "ecosystems": [
@@ -312,9 +312,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-infosec-wheel/pull/19",
-          "compatibilityDisplay": "60%",
-          "compatibilityMin": 60,
-          "compatibilityMax": 60
+          "compatibilityDisplay": "61%",
+          "compatibilityMin": 61,
+          "compatibilityMax": 61
         }
       ],
       "ecosystems": [
@@ -363,128 +363,6 @@
         "npm"
       ],
       "oldestAlert": "2026-04-21T22:25:08Z"
-    },
-    {
-      "repo": "Buffalo-Drinking-Game/buffalo-drinking-game",
-      "name": "buffalo-drinking-game",
-      "owner": "Buffalo-Drinking-Game",
-      "isPrivate": false,
-      "language": "TypeScript",
-      "alertCounts": {
-        "critical": 3,
-        "high": 25,
-        "medium": 26,
-        "low": 7,
-        "unknown": 0
-      },
-      "totalAlerts": 61,
-      "openPRs": 5,
-      "prs": [
-        {
-          "number": 33,
-          "title": "Bump the npm_and_yarn group across 1 directory with 2 updates",
-          "createdAt": "2026-06-12T23:46:09Z",
-          "updatedAt": "2026-08-07T05:56:40Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/33",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 38,
-          "title": "Bump react and @types/react",
-          "createdAt": "2026-08-10T01:13:17Z",
-          "updatedAt": "2026-08-11T16:46:09Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/38",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 39,
-          "title": "Bump @astrojs/react from 5.0.0 to 6.0.2",
-          "createdAt": "2026-08-10T01:13:59Z",
-          "updatedAt": "2026-08-11T19:17:56Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/39",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 40,
-          "title": "Bump react-dom and @types/react-dom",
-          "createdAt": "2026-08-17T01:14:20Z",
-          "updatedAt": "2026-09-15T15:01:41Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/40",
-          "compatibilityDisplay": null,
-          "compatibilityMin": null,
-          "compatibilityMax": null
-        },
-        {
-          "number": 41,
-          "title": "Bump framer-motion from 12.40.0 to 13.1.0",
-          "createdAt": "2026-08-17T01:14:47Z",
-          "updatedAt": "2026-08-31T09:28:20Z",
-          "isDependabot": true,
-          "isSecurityUpdate": false,
-          "autoMergeEnabled": false,
-          "mergeable": null,
-          "mergeableState": "unknown",
-          "isDraft": false,
-          "labels": [
-            "dependencies",
-            "javascript"
-          ],
-          "url": "https://github.com/Buffalo-Drinking-Game/buffalo-drinking-game/pull/41",
-          "compatibilityDisplay": "60%",
-          "compatibilityMin": 60,
-          "compatibilityMax": 60
-        }
-      ],
-      "ecosystems": [
-        "npm"
-      ],
-      "oldestAlert": "2026-05-11T20:05:43Z"
     },
     {
       "repo": "kylifornication-code/thedrizzle",
@@ -558,9 +436,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/60",
-          "compatibilityDisplay": "77%",
-          "compatibilityMin": 77,
-          "compatibilityMax": 77
+          "compatibilityDisplay": "78%",
+          "compatibilityMin": 78,
+          "compatibilityMax": 78
         },
         {
           "number": 62,
@@ -598,9 +476,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/thedrizzle/pull/68",
-          "compatibilityDisplay": "71%",
-          "compatibilityMin": 71,
-          "compatibilityMax": 71
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         },
         {
           "number": 71,
@@ -740,9 +618,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/41",
-          "compatibilityDisplay": "19%",
-          "compatibilityMin": 19,
-          "compatibilityMax": 19
+          "compatibilityDisplay": "15%",
+          "compatibilityMin": 15,
+          "compatibilityMax": 15
         },
         {
           "number": 42,
@@ -760,9 +638,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/ncaa-wrestling-bracket/pull/42",
-          "compatibilityDisplay": "79%",
-          "compatibilityMin": 79,
-          "compatibilityMax": 79
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         },
         {
           "number": 43,
@@ -862,9 +740,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/31",
-          "compatibilityDisplay": "78%",
-          "compatibilityMin": 78,
-          "compatibilityMax": 78
+          "compatibilityDisplay": "79%",
+          "compatibilityMin": 79,
+          "compatibilityMax": 79
         },
         {
           "number": 32,
@@ -902,9 +780,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/lennys-podcast-recapper/pull/33",
-          "compatibilityDisplay": "74%",
-          "compatibilityMin": 74,
-          "compatibilityMax": 74
+          "compatibilityDisplay": "73%",
+          "compatibilityMin": 73,
+          "compatibilityMax": 73
         },
         {
           "number": 35,
@@ -964,9 +842,9 @@
             "javascript"
           ],
           "url": "https://github.com/kylifornication-code/the-comeback/pull/1",
-          "compatibilityDisplay": "71%",
-          "compatibilityMin": 71,
-          "compatibilityMax": 71
+          "compatibilityDisplay": "72%",
+          "compatibilityMin": 72,
+          "compatibilityMax": 72
         }
       ],
       "ecosystems": [
